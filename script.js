@@ -44,7 +44,7 @@ if (slides.length) slides[0].classList.add('active');
 if (sliderContainer) {
   sliderContainer.addEventListener('mouseenter', () => clearInterval(autoSlide));
   sliderContainer.addEventListener('mouseleave', () => {
-    autoSlide = setInterval(() => changeSlide(1), 6000);
+    // autoSlide = setInterval(() => changeSlide(1), 6000);
   });
 }
 
@@ -230,3 +230,4 @@ document.addEventListener('DOMContentLoaded', () => {
     serviceField.style.color = serviceField.value ? themeColor : '#888';
   });
 });
+
